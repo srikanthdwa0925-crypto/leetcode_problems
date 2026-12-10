@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0047-permutations-ii) |
+| [0054-spiral-matrix](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0074-search-a-2d-matrix) |
@@ -256,12 +257,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/0054-spiral-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2390-removing-stars-from-a-string](https://github.com/srikanthdwa0925-crypto/leetcode_problems/tree/master/2390-removing-stars-from-a-string) |
 ## Backtracking
